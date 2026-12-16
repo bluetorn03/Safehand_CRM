@@ -1,0 +1,6 @@
+{
+  "name": "FinVeda Financial & Client CRM",
+  "description": "Enterprise financial and client management CRM for loan portfolios, principal and interest collections, investor returns, documents, and audit tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
